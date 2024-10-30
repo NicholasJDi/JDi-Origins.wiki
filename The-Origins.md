@@ -1,4 +1,4 @@
-# Origins
+# The Origins
 ## Spirit Fox
 ![Spirit Fox Image](https://cdn.modrinth.com/data/cached_images/27495ecf09b43ffcb80415bd578096f68939d304.png)
 ### Shy
