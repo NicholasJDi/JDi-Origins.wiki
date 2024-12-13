@@ -32,4 +32,4 @@ Due To Being Near Spirits All your Life Your Skin Has Been Tinted Silver
 ## Snow Wolf (Unfinished Idea)
 ### Description
 A Shy Wolf That Can Manipulate Snow At Will
-## Light Fairy (Likely To Change)
+## Stellar Fairy (Unfinished Idea)
