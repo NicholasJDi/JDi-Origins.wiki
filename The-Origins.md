@@ -22,8 +22,8 @@ Because You Were Born Under The Moon, During The Night You Can Hit Harder Using 
 Because You Were Born Under The Moon, You Can Only Heal During The Night
 ### Berry Loving Fox
 Due To Being A Fox You Love Berries, So Eating Them Heals You
-## Spirit Mage (Unfinished)
-![Spirit Mage Image](https://cdn.modrinth.com/data/NKd6Kd6e/images/59c9323f7dfa8381b5b31f290fbb2830e95e2a03.png)
+## Soul Mage (Unfinished)
+![Soul Mage Image](https://cdn.modrinth.com/data/NKd6Kd6e/images/59c9323f7dfa8381b5b31f290fbb2830e95e2a03.png)
 ### Spirit Phasing
 You Can Control The Spirits To Lower Your Body's Density
 ### Silver Skin
