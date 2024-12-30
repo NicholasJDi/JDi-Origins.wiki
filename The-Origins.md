@@ -1,5 +1,5 @@
 ## Spirit Fox
-![Spirit Fox Image](https://cdn.modrinth.com/data/cached_images/27495ecf09b43ffcb80415bd578096f68939d304.png)
+![A Extremaly Powerful Shy Fox Born Under The Moonlight Trapped Between The Material World And The Spirit Realm](https://cdn.modrinth.com/data/NKd6Kd6e/images/27495ecf09b43ffcb80415bd578096f68939d304.png)
 ### Shy
 Due To Being Part Spirit You Are Not Easily Noticed, So You Were Alone Most Of Your Life, Due To This You Are Extremely Shy And Subconsciously Phase More Into The Spiritual Realm When Near Others. (You Become Harder To See [50% Transparent])
 ### Silver Skin
@@ -20,14 +20,16 @@ Due To Being Intertwined Between Worlds, You Can Store Things In the Spiritual R
 Because You Were Born Under The Moon, During The Night You Can Hit Harder Using The Moon's Power. (You Hit 50% Harder)
 ### Lunar Healing
 Because You Were Born Under The Moon, You Can Only Heal During The Night
+### Spirit Sense
+Due To Being A Spirit, You Can Sense Others. (All Entities Glow For You While Sneaking)
 ### Berry Loving Fox
 Due To Being A Fox You Love Berries, So Eating Them Heals You
-## Soul Mage (Unfinished)
-![Soul Mage Image](https://cdn.modrinth.com/data/NKd6Kd6e/images/59c9323f7dfa8381b5b31f290fbb2830e95e2a03.png)
-### Spirit Phasing
-You Can Control The Spirits To Lower Your Body's Density
-### Silver Skin
-Due To Being Near Spirits All your Life Your Skin Has Been Tinted Silver
+## Soul Mage
+![A Powerfull Mage That Has Harnessed The Power Of The Soul](https://cdn.modrinth.com/data/NKd6Kd6e/images/a5963dac6dd84307e7e85c39fa53e64811285573.png)
+### Soul Enter
+You Can Enter The Soul Of Anyone
+### Soul Sense
+You Can Sense The Soul Of Players. (All Players Glow For You While Sneaking, Spirit Fox Is Excluded.)
 # Planned Origins
 ## Snow Wolf (Unfinished Idea)
 ### Description
